@@ -1,0 +1,17 @@
+Time resolution is 1 ps
+Note: Uji ripple_adder_n N=32 selesai, jumlah error = 0
+Time: 5160 ns  Iteration: 0  Process: /tb_ripple_adder_all/T32/stim  File: C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd
+Note: Uji ripple_adder_n N=16 selesai, jumlah error = 0
+Time: 5160 ns  Iteration: 0  Process: /tb_ripple_adder_all/T16/stim  File: C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd
+Note: Uji ripple_adder_n N=8 selesai, jumlah error = 0
+Time: 5160 ns  Iteration: 0  Process: /tb_ripple_adder_all/T8/stim  File: C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd
+Note: Uji ripple_adder_n N=4 selesai, jumlah error = 0
+Time: 5160 ns  Iteration: 0  Process: /tb_ripple_adder_all/T4/stim  File: C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd
+Note: Uji ripple_adder_n N=32 selesai, jumlah error = 0
+Time: 5160 ns  Iteration: 0  Process: /tb_ripple_adder_all/T32/stim  File: C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd
+Note: Uji ripple_adder_n N=16 selesai, jumlah error = 0
+Time: 5160 ns  Iteration: 0  Process: /tb_ripple_adder_all/T16/stim  File: C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd
+Note: Uji ripple_adder_n N=8 selesai, jumlah error = 0
+Time: 5160 ns  Iteration: 0  Process: /tb_ripple_adder_all/T8/stim  File: C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd
+Note: Uji ripple_adder_n N=4 selesai, jumlah error = 0
+Time: 5160 ns  Iteration: 0  Process: /tb_ripple_adder_all/T4/stim  File: C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd

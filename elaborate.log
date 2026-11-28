@@ -1,0 +1,24 @@
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot tb_ripple_adder_all_behav xil_defaultlib.tb_ripple_adder_all -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling architecture structural of entity xil_defaultlib.ripple_adder_n [\ripple_adder_n(n=4)\]
+Compiling architecture sim of entity xil_defaultlib.tb_adder_n [\tb_adder_n(n=4)\]
+Compiling architecture structural of entity xil_defaultlib.ripple_adder_n [ripple_adder_n_default]
+Compiling architecture sim of entity xil_defaultlib.tb_adder_n [tb_adder_n_default]
+Compiling architecture structural of entity xil_defaultlib.ripple_adder_n [\ripple_adder_n(n=16)\]
+Compiling architecture sim of entity xil_defaultlib.tb_adder_n [\tb_adder_n(n=16)\]
+Compiling architecture structural of entity xil_defaultlib.ripple_adder_n [\ripple_adder_n(n=32)\]
+Compiling architecture sim of entity xil_defaultlib.tb_adder_n [\tb_adder_n(n=32)\]
+Compiling architecture sim of entity xil_defaultlib.tb_ripple_adder_all
+Built simulation snapshot tb_ripple_adder_all_behav

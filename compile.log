@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_adder_n.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_adder_n'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/MATERI DAN TUGAS KULIAH SEMESTER 3/Sistem Tertanam - Bapak Faris Yusuf/Praktik/Modul 14/modul_14/modul_14.srcs/sim_1/new/tb_ripple_adder_all.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_ripple_adder_all'
